@@ -1,0 +1,50 @@
+# ===== Python cache =====
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ===== Virtual Environment =====
+venv/
+env/
+.venv/
+
+# ===== Environment variables =====
+.env
+
+# ===== IDE / Editor =====
+.vscode/
+.idea/
+*.iml
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
+
+# ===== Logs =====
+*.log
+
+# ===== Flask =====
+instance/
+.webassets-cache
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== Uploaded / Generated files =====
+uploads/
+generated/
+output/
+
+# ===== Tests / Coverage =====
+.coverage
+htmlcov/
+
+# ===== Build =====
+build/
+dist/
+*.egg-info/
+
+# ===== Database =====
+*.sqlite3
+*.db
+*.sqlite

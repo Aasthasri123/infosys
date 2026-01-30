@@ -1,0 +1,14 @@
+flask==2.3.3
+flask-sqlalchemy==3.0.5
+flask-login==0.6.3
+werkzeug==2.3.7
+google-generativeai==0.3.0
+python-dotenv==1.0.0
+requests==2.31.0
+flask-cors==4.0.0 
+#flask-migrate==4.0.5 
+pymysql==1.1.0 
+gunicorn==21.2.0
+beautifulsoup4==4.12.3
+PyPDF2==3.0.1
+python-pptx==0.6.23

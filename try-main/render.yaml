@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: smart-quizzer
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: SQLITE_DB_PATH
+        value: /var/data/quizzes.db
+      - key: UPLOAD_FOLDER
+        value: /var/data/uploads
+    disk:
+      name: smart-quizzer-data
+      mountPath: /var/data
+      sizeGB: 1
